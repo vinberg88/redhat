@@ -1,7 +1,5 @@
 Redhat 10.2 and KDE 6 - Install KDE 6 via RedHat Enterprise Linux 10 - WSL - X410 - Windows 11 - Linux - 2026
 
-❤ Thank you for being a part of Redhat 10 and KDE 6 for WSL2 ❤
-
 Install Redhat 10 via this link for WSL: https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
 How to install KDE 6 via Red Hat Enterprise Linux 10.2 - TEXT VIA GITHUB for WSL.
@@ -14,7 +12,6 @@ Go here for more info - RedHat WSL - GITHUB Guide - https://github.com/vinberg88
 
 See here how to install REDHAT 10: https://github.com/vinberg88/redhat/blob/main/Redhat-10.2-KDE6.txt
 
-                                            RedHat 10 Install https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
                                             RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
 
@@ -24,19 +21,22 @@ See here how to install REDHAT 10: https://github.com/vinberg88/redhat/blob/main
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download Redhat 10.2: https://developers.redhat.com/products/rhel/download
+                                            RedHat 10 Install https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
+
+                                                    ❤ Thank you for being a part of Redhat 10 and KDE 6 for WSL2 ❤
+
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - REDHAT 10 AND KDE 6
 
@@ -106,11 +106,13 @@ TIME TO START INSTALL OF KDE 6 AND Red Hat Enterprise Linux 10.2 VIA WINDOWS 11 
 
 ------------------------------------------------------
 
-Download REDHAT 10.2 for wsl ✅
+Download REDHAT 10.2 for wsl from redhat page ✅
 
 Download Red Hat Enterprise Linux 10.2 here: https://developers.redhat.com/products/rhel/download
 
+
 Sign in to REDHAT PAGE and find: Red Hat Enterprise Linux 10.2 - Architecture: x86_64 - Image type: WSL2 image
+
 
 You will see this and download - last in image is WSL REDHAT for Windows11:
 
@@ -146,6 +148,7 @@ Now run this from powershell: wsl -d RedHatEnterpriseLinux-10.2 -u root
 
 CHANGE THE DEFAULT USERNAME FOR REDHAT 10. The official RHEL 10.2 WSL image uses: cloud-user ✅
 
+
 Change cloud-user to your own username. Example: My username is adolf.
 
 
@@ -173,15 +176,25 @@ Type in terminal CD so you are in root dir: CD
 
 ------------------------------------------------------
 
-Now registerat REDHAT 10 via terminal in WSL. Login in terminal and use same login as redhat page ✅
+Now registerat REDHAT 10 via terminal in WSL. Login in terminal and use same login as redhat page homepage✅
 
 Copy and paste in terminal - root user: subscription-manager register
 
-Follow instructions in terminal for REDHAT 10.2
+Follow instructions in terminal for REDHAT 10.2 : login is same as for homepage: Email and Password.
+
+------------------
+
+Email for me: vinberg@bahnhof.se
+
+Next password for homepage: xF^cyvqzK%!VkdsCKA1n
+
+------------------
+
+Contorl after register that all works
 
 Copy and paste in terminal - root user: subscription-manager status
 
-You will see this if all works on REDHAT 10.2
+You will see this if all works on REDHAT 10
 
 +-------------------------------------------+
    System Status Details
@@ -199,13 +212,13 @@ Overall Status: Registered
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
@@ -226,7 +239,7 @@ sudo nano /etc/dnf/dnf.conf
 
 Add the following line: max_parallel_downloads=10 and fastestmirror=True in bottom in nano.
 
-max_parallel_downloads=20
+max_parallel_downloads=10
 fastestmirror=True
 
 ------------------------------------------------------
@@ -252,11 +265,11 @@ Copy and paste in terminal - root user: sudo EDITOR=nano visudo
 Like this - Change adolf to your username.
 
 adolf ALL=(ALL) ALL
-root ALL=(ALL) ALL
 
 ------------------------------------------------------
 
 Restart Redhat 10.2 and login as normal user - Restart Redhat 10.2 and login as normal user ✅
+
 
 After restart you will see you username in terminal: [adolf@vinberg88 ~]$
 
@@ -310,8 +323,6 @@ sudo echo -e "DESKTOP=KDE\nPREFERRED=startplasma-x11" > sudo /etc/sysconfig/desk
 
 ------------------------------------------------------
 
-                                            RedHat 10 Install - https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
-
                                             RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
 
            .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.2 (2.9.12.0)
@@ -320,19 +331,19 @@ sudo echo -e "DESKTOP=KDE\nPREFERRED=startplasma-x11" > sudo /etc/sysconfig/desk
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            WM: WSLg 1.0.79 (Wayland)
+                                            RedHat 10 Install https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
 ------------------------------------------------------
 
@@ -368,13 +379,13 @@ Put this in terminal to Test: fastfetch
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
@@ -406,117 +417,32 @@ sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
 
 ------------------------------------------------------
 
-Install Snapd for RedHat 10.2.
-
-Copy and paste: sudo dnf install snapd*
-
-Copy and paste all. Do this 3 times.
-
-sudo systemctl enable --now snapd.socket
-sudo systemctl enable snapd.socket --now
-sudo systemctl enable snapd
-sudo ln -s /var/lib/snapd/snap /snap
-
-------------------------------------------------------
-
-Restart REDHAT 10 - RESTART redhat 10 - RESTART redhat 🔟 
-
-------------------------------------------------------
-
-Continue installing snapd Programs for Redhat 10.2
-
-Copy and paste: sudo snap install core
-
-Copy and paste: sudo snap install snapd
-
-Copy and paste: sudo snap install mesa-2404
-
-Copy and paste: sudo snap install code-insiders --Classic
-
-Themes to install for REDHAT via snapd =)
-
-sudo snap install oxygen-cursors
-sudo snap install gtk-theme-nordic --edge
-sudo snap install numix-icon-theme-square
-sudo snap install tela-icons
-sudo snap install bibata-modern-ice-cursor
-sudo snap install gtk-theme-pocillo
-sudo snap install gtk-theme-qogirbudgie
-sudo snap install icon-theme-yaru-mate --edge
-sudo snap install icon-theme-elementary --edge
-sudo snap install cursor-theme-bibata
-sudo snap install arcaurora-cursors
-sudo snap install feren-os-theme
-sudo snap install cursor-theme-googledot
-sudo snap install icon-theme-elementary
-sudo snap install icon-theme-cat
-sudo snap install gtk-theme-vimix --edge
-sudo snap install gtk-theme-fluent
-sudo snap install gtk-theme-yaru-mate
-sudo snap install gtk-theme-elementary --edge
-sudo snap install gtk-theme-zorin --edge
-sudo snap install gtk-theme-qogir --edge
-sudo snap install icon-theme-yaru-cinnamon --edge
-sudo snap install icon-theme-fluent --edge
-sudo snap install gtk-theme-colloid --edge
-sudo snap install icon-theme-colloid --edge
-sudo snap install gtk-theme-matcha --edge
-sudo snap install gtk-theme-yaru-cinnamon --edge
-sudo snap install mojave-themes
-sudo snap install vimix-themes
-sudo snap install adapta-theme-colorpack
-sudo snap install orchis-themes
-sudo snap install pop-themes
-sudo snap install gtk-theme-orchis --edge
-sudo snap install yaru-remix-themes
-sudo snap install dg-adw-gtk3-theme
-sudo snap install adw-gtk3-theme
-sudo snap install numix-gtk-themes --edge
-sudo snap install icon-theme-papirus --edge
-sudo snap install gtk-theme-traditionalhumanized --edge
-sudo snap install icon-theme-breeze --edge
-sudo snap install gtk-theme-breeze
-
-Find More Programs for REDHAT vua snapd - https://snapcraft.io
-
-------------------------------------------------------
-
-Install LibreOffice for RedHat 10.2 via flatpak
+Install LibreOffice for RedHat 10.2 via flatpak - Nice for KDE 6
 
 Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
 
 Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 
-Copy and paste: sudo flatpak install flathub org.libreoffice.LibreOffice
-
-Copy and paste: sudo flatpak install flathub com.wps.Office
-
-Copy and paste: sudo flatpak install flathub io.github.kolunmi.Bazaar
-
-Copy and paste: sudo flatpak install flathub space.f1nn.chorus
+Copy and paste: sudo flatpak install flathub com.discordapp.Discord
 
 Find more programs for FLATPAK here: https://flathub.org
 
 ------------------------------------------------------
 
-Install LibreOffice via rpm package for REDHAT 10
+Install LibreOffice via rpm package for REDHAT 10 and KDE 6
 
 wget https://mirror.accum.se/mirror/documentfoundation.org/libreoffice/stable/26.2.6/rpm/x86_64/LibreOffice_26.2.6_Linux_x86-64_rpm.tar.gz
-
 tar -xzvf LibreOffice_26.2.6_Linux_x86-64_rpm.tar.gz
-
 cd LibreOffice_26.2.6.3_Linux_x86-64_rpm
-
 cd RPMS
-
 sudo dnf install -y *.rpm
+cd
 
 ------------------------------------------------------
 
 Now lets install Spotify From Sweden - REDHAT 10.2
 
 sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
-
 sudo dnf -y install spotify-client
 
 ------------------------------------------------------
@@ -524,7 +450,6 @@ sudo dnf -y install spotify-client
 Gimp for REDHAT 10.2.
 
 sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
-
 sudo dnf install gimp -y
 
 ------------------------------------------------------
@@ -537,13 +462,13 @@ sudo dnf install gimp -y
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
@@ -581,12 +506,6 @@ cd
 
 ------------------------------------------------------
 
-Install some more programs for REDHAT 10 and KDE 6 - 2026
-
-sudo dnf install -y ffmpeg* dconf-editor xhost procps bind-utils iproute iputils nmap-ncat --allowerasing --skip-broken
-
-------------------------------------------------------
-
 Copy and Paste in terminal for REDHAT 10.2
 
 xdg-user-dirs-update
@@ -613,19 +532,9 @@ sudo dnf install dconf-editor curl wget git bash* zeal* qt5* gtk* librepo* --nob
 
 ------------------------------------------------------
 
-Install THEMES for KDE 6 and RedHat 10.2
-
-sudo yum install tau-helium plasma-integration kf6-breeze-icons kf6-kiconthemes gtk4-theme-orchis adwaita-cursor-theme mkdocs-material desktop-backgrounds-waves papirus-icon-theme -y
-sudo yum install adwaita-icon-theme epapirus-icon-theme fluent-kde-theme google-black-cursor-theme plasma-mobile-sounds oxygen-sounds gtk2-engines papirus-icon-theme-dark -y
-sudo yum install bibata-cursor-theme breeze-icon-theme-rcc tango-icon-theme rust-syntect+default-themes-devel plymouth-theme-script grantleetheme plank-theme-orchis -y
-sudo yum install papirus-icon-theme-light plymouth-system-theme metacity-theme-orchis kf6-kiconthemes-html kf6-kiconthemes-doc kf6-kiconthemes-devel kf6-kiconthemes -y
-sudo yum install fluent-kde-theme-sddm fluent-kde-theme fluent-icon-theme breeze-plus-icon-theme breeze-icon-theme breeze-cursor-theme kf6-kiconthemes grantleetheme -y
-
-------------------------------------------------------
-
 COPY AND PASTE FOR Redhat 10 AND KDE 6 DESKTOP - 2026 - WSL - LinuX
 
-wget https://www.braknulla.se/Tokyonight-Dark-Icons.zip
+wget https://www.xhamster.nu/Tokyonight-Dark-Icons.zip
 
 sudo mkdir -p ~/.local/share/Icons
 
@@ -639,7 +548,7 @@ For KDE Plasma Desktop and REDHAT 10 and KDE 6
 
 git clone --depth=1 https://github.com/catppuccin/kde catppuccin-kde && cd catppuccin-kde
 
-Run the install script using ./install.sh and follow the instructions.
+Run the install script using: sudo ./install.sh
 
 ------------------------------------------------------
 
@@ -678,7 +587,7 @@ DONE - alot of problem fixed REDHAT 10.2 and KDE 6 for WSL and WINDOWS 11.
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
@@ -714,7 +623,9 @@ Last step for Red Hat Enterprise Linux 10 — KDE Plasma 6 + X410
 
 The last thing to install is the start script that makes KDE Plasma 6 work with X410 under WSL2.
 
+
 IMPORTANT!: START X410 XSERVER FOR WINDOWS 11 FIRST.
+
 
 NOTE: Do not continue until X410 is runningv via WINDOWS 11
 
@@ -724,18 +635,14 @@ wget -O install-kde6-x410-rhel10.sh \
 https://raw.githubusercontent.com/vinberg88/redhat/main/scripts/install-kde6-x410-rhel10.sh
 
 chmod +x install-kde6-x410-rhel10.sh
+
+sudo mkdir /home/adolf/.local/state
+
+sudo mkdir /home/adolf/.local/state/kde6-x410
+
 ./install-kde6-x410-rhel10.sh
 
-If you get an error run this lines.
-
-sudo chown -R "$USER:$(id -gn)" "$HOME/.local/state/kde6-x410"
-chmod -R u+rwX "$HOME/.local/state/kde6-x410"
-
-rm -f "$HOME/.local/state/kde6-x410/session.pid"
-rm -f "$HOME/.local/state/kde6-x410/session.log"
-
-ls -ld ~/.local/state/kde6-x410
-ls -la ~/.local/state/kde6-x410
+----
 
 Now check the installation via terminal:
 
@@ -772,6 +679,19 @@ Copy and PASTE in TERMINAL: kde6-x410 start
 
 NOTE: IT TAKE SOME TIME TO START FIRST ROUND - JUST WAIT REDHAT WORKS WELL UNDER WSL =)
 
+---- --- --- --- --- --- ---
+
+IF YOU GET AN ERROR RUN THIS IN TERMINAL WHEN YOU START KDE 6
+
+sudo chown -R "$USER:$(id -gn)" "$HOME/.local/state/kde6-x410"
+chmod -R u+rwX "$HOME/.local/state/kde6-x410"
+
+rm -f "$HOME/.local/state/kde6-x410/session.pid"
+rm -f "$HOME/.local/state/kde6-x410/session.log"
+
+ls -ld ~/.local/state/kde6-x410
+ls -la ~/.local/state/kde6-x410
+
 -----------------------------------
 
 Regards Mattias Vinberg - Red Hat Enterprise Linux 10.2 - KDE 6 - X410 - Linux - Microsoft - Windows 11 - Sweden - 2026
@@ -785,13 +705,13 @@ Regards Mattias Vinberg - Red Hat Enterprise Linux 10.2 - KDE 6 - X410 - Linux -
          MMMMMMMMMMMMMMMMMMMMMM             
         ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
         MMMMMMMMMMMMMMMMMMMMMMMM            
-  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (25H2) x86_64 
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
  MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
 MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
 MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
 MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
 `MMMMMMMMMMMMM.                 ,MMMMM.     
- `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
     MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
       MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.2 (Coughlan) x86_64
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
