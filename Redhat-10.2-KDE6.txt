@@ -14,7 +14,6 @@ Go here for more info - RedHat WSL - GITHUB Guide - https://github.com/vinberg88
 
 See here how to install REDHAT 10: https://github.com/vinberg88/redhat/blob/main/Redhat-10.2-KDE6.txt
 
-
                                             RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
 
            .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.2 (2.9.12.0)
@@ -38,7 +37,6 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
                                             RedHat 10 Install https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
                                                     ❤ Thank you for being a part of Redhat 10 and KDE 6 for WSL2 ❤
-
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - REDHAT 10 AND KDE 6
 
@@ -101,6 +99,12 @@ allows users to run a Linux environment directly on their Windows
 machine without needing a separate virtual machine or dual-booting.
 
 More info - RedHat WSL - GITHUB Guide - https://github.com/vinberg88/redhat
+
+------------------------------------------------------
+
+https://www.redhat.com/en/summit/connect/emea/stockholm-2026
+
+Come and see US Live at - Red Hat Summit: Connect 2026 Stockholm
 
 ------------------------------------------------------
 
@@ -188,7 +192,7 @@ Follow instructions in terminal for REDHAT 10.2 : login is same as for homepage:
 
 Email for me: vinberg@bahnhof.se
 
-Next password for homepage: xF^cyvqzK%!VkdsCKA1n
+Next password for homepage: Balle123456789!
 
 ------------------
 
@@ -726,4 +730,10 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
 
 Red Hat - RHEL - Red Hat Inc - 2026 - REDHAT WSL SETUP - https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
------------------------------------
+------------------------------------------------------
+
+https://www.redhat.com/en/summit/connect/emea/stockholm-2026
+
+Come and see US Live at - Red Hat Summit: Connect 2026 Stockholm
+
+------------------------------------------------------
