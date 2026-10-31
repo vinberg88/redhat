@@ -2,6 +2,8 @@ Redhat 10.2 and KDE 6 - Install KDE 6 via RedHat Enterprise Linux 10 - WSL - X41
 
 Install Redhat 10 via this link for WSL: https://github.com/vinberg88/redhat/blob/main/REDHAT-INSTALL.txt
 
+Download Redhat 10.2: https://developers.redhat.com/products/rhel/download
+
 How to install KDE 6 via Red Hat Enterprise Linux 10.2 - TEXT VIA GITHUB for WSL.
 https://github.com/vinberg88/redhat/blob/main/Redhat-10.2-KDE6.txt
 
