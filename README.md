@@ -275,7 +275,8 @@ This repository pushes that setup one step further and documents complete Linux 
 - 🟢 **MATE Desktop** — light, traditional, a good first X410 target
 - 🔵 **GNOME** — closest to a standard RHEL workstation feel
 - 🟣 **KDE Plasma 6** — the most configurable full-session experiment, with a working launcher
-
+- 🟣 **NIRI DMS** — Niri is not your typical tiling window manager.
+- 
 The goal is a clean, repeatable path for **WSL2 + systemd + GUI + audio**. Use **X410** when you want a complete X11 desktop. Keep **WSLg** for native GUI apps and PulseAudio.
 
 ---
