@@ -8,7 +8,7 @@ Coming SONE..
 
 ❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
 
-DOWNLOAD REDHAT 10.3 HERE: https://developers.redhat.com/products/rhel/download
+DOWNLOAD REDHAT 10.3 - https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 Go here for more info - RedHat WSL - GITHUB Guide - https://github.com/vinberg88/redhat
 
@@ -35,7 +35,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - REDHAT 10 AND NIRI
@@ -196,7 +196,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ------------------------------------------------------
 
@@ -311,7 +311,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ------------------------------------------------------
 
@@ -367,7 +367,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ------------------------------------------------------
 
@@ -451,7 +451,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ------------------------------------------------------
 
@@ -525,7 +525,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ------------------------------------------------------
 
@@ -569,7 +569,7 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
          MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
             `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
                 ``MMMMMMMMMMMMMMMMM'                                                                                      
-                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download#downloadsbyrelease
                                       
 Red Hat Enterprise Linux, RHEL and CentOS are trademarks
 or registered trademarks of Red Hat, Inc. or its subsidiaries in the US
