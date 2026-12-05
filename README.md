@@ -276,7 +276,7 @@ This repository pushes that setup one step further and documents complete Linux 
 - 🔵 **GNOME** — closest to a standard RHEL workstation feel
 - 🟣 **KDE Plasma 6** — the most configurable full-session experiment, with a working launcher
 - 🟣 **NIRI DMS** — Niri is not your typical tiling window manager.
-- 
+
 The goal is a clean, repeatable path for **WSL2 + systemd + GUI + audio**. Use **X410** when you want a complete X11 desktop. Keep **WSLg** for native GUI apps and PulseAudio.
 
 ---
@@ -362,7 +362,9 @@ solutions that make it easier for enterprises to work across platforms and envir
 to the network edge. By operating transparently and responsibly, we continue to be a catalyst in open 
 source communities, helping you build flexible, powerful IT infrastructure solutions.
 
-Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+Download RedHat 10 HERE VIA REDHATS HOMEPAGE.
+
+    https://developers.redhat.com/products/rhel/download#downloadsbyrelease
 
 ❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
 
