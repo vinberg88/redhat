@@ -38,7 +38,7 @@ A community project for running a real Red Hat Enterprise Linux userspace under 
 </div>
 
 ---
-## 🟢 NIRI DMS - REDHAT 10 - FOR WSL and WINDOWS 11
+## 🟢 Install NIRI DMS - REDHAT 10 - FOR WSL and WINDOWS 11
 
 About NIRI DMS - https://duxlabs.dev
 
