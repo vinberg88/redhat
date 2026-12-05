@@ -1,9 +1,6 @@
 <div align="center">
 
-<img src="assets/redhat-readme-header.svg" alt="Red Hat Enterprise Linux 10.2 on WSL2 — MATE, GNOME and KDE Plasma 6" width="100%">
-
-<img width="1000" height="500" alt="ed" src="https://github.com/user-attachments/assets/0bcccff9-d705-43d1-b0bc-88bc06348c18" />
-
+<img width="800" height="500" alt="ed" src="https://github.com/user-attachments/assets/0bcccff9-d705-43d1-b0bc-88bc06348c18" />
 
 # Red Hat Enterprise Linux on WSL - REDHAT 10
 
