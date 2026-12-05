@@ -316,9 +316,26 @@ Modern WSL2 can run **systemd**, which is what makes services and full desktop-s
 
 | Desktop | Style | Display target | Status |
 |---|---|---|---|
+| 🟢 **NIRI** | Traditional, lightweight | Wayland | DONE |
 | 🟢 **MATE** | Traditional, lightweight | X410 / X11 | DONE |
 | 🔵 **GNOME** | Modern RHEL-style workstation | WSLg / X11 experiments | Comming SONE |
 | 🟣 **KDE Plasma 6** | Feature-rich, highly customizable | X410 / X11 | 🧪 Launcher available |
+
+---
+## 🟢 NIRI DMS - REDHAT 10 - FOR WSL and WINDOWS 11
+
+About NIRI DMS - https://duxlabs.dev
+
+Niri is not your typical tiling window manager. It describes itself as a "scrollable tiling Wayland compositor," and that
+one word, scrollable changes everything. Traditional tiling WMs like i3 or Sway divide your screen into a fixed grid. Every
+time you open a new window, all the existing ones get reshuffled and resized. If you have ever lost track of your editor because
+Firefox decided to squish it into a 200-pixel-wide column, you know exactly how jarring that can be. Niri works differently.
+Windows are arranged in columns on an infinite horizontal strip that extends to the right. Opening a new window never causes
+existing windows to resize. You simply scroll sideways to bring other windows into view, much like flipping through pages on a tablet.
+
+How to install NIRI via REDHAT 10.3 - TEXT VIA GITHUB 🔟
+
+
 
 ---
 
