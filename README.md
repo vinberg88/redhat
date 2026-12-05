@@ -334,9 +334,39 @@ Firefox decided to squish it into a 200-pixel-wide column, you know exactly how 
 Windows are arranged in columns on an infinite horizontal strip that extends to the right. Opening a new window never causes
 existing windows to resize. You simply scroll sideways to bring other windows into view, much like flipping through pages on a tablet.
 
-How to install NIRI via REDHAT 10.3 - TEXT VIA GITHUB 🔟
+How to install NIRI DMS via REDHAT 10.3 - TEXT VIA GITHUB 🔟
 
+    https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt
 
+How to install NIRI DMS via REDHAT 10.3 - MOVIE VIA YOTUBE 🔟
+
+    Comming SONE...
+
+<p align="center">
+<a href="https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt">
+<img width="1920" height="1080" alt="Redhat10-NIRI" src="https://github.com/user-attachments/assets/250f6871-4f9f-4648-8def-f69151bbaff5" />
+</p>
+
+About Red Hat Enterprise Linux 10.3 - https://www.Redhat.com/en
+
+Red Hat is the leading provider of enterprise open source software—including Linux®, hybrid cloud, AI, and automation
+technologies. We work alongside a community of contributors, customers, and partners to build technology that unlocks
+opportunities for innovation, everywhere. With engineers connected to open source communities, the freedom of our
+subscription model, and a broad portfolio of Products that's constantly expanding, Red Hat is here to help
+you face your business challenges head-on. We're successful because we stay true to the original intent
+of open source. Red Hat taps into the collective talent and innovation of open source communities to produce
+better software. Red Hatters are empowered to contribute their ideas and skills, no matter their
+job title. Passionate, diverse groups of people are free to debate, collaborate, and take action.
+Together, we create an environment where the best ideas thrive. Red Hat delivers hardened, open source
+solutions that make it easier for enterprises to work across platforms and environments, from the core datacenter
+to the network edge. By operating transparently and responsibly, we continue to be a catalyst in open 
+source communities, helping you build flexible, powerful IT infrastructure solutions.
+
+Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
+
+Regards Mattias Vinberg - Stockholm - Sweden - 2026
 
 ---
 
@@ -344,7 +374,11 @@ How to install NIRI via REDHAT 10.3 - TEXT VIA GITHUB 🔟
 
 MATE is a strong WSL candidate: a complete traditional desktop without an especially heavy graphics stack.
 
+
+<p align="center">
+<a href="https://github.com/vinberg88/redhat/blob/main/Redhat-10.2-MATE.txt">
 <img width="1920" height="1080" alt="Redhat-10 2-MATE" src="https://github.com/user-attachments/assets/6329c1a8-ab34-4f64-92cf-fd169f1de2f5" />
+</p>
 
 How to install Mate desktop via REDHAT 10.2 - TEXT VIA GITHUB 🔟
 
