@@ -1,7 +1,7 @@
 Redhat 10 and NIRI - Install NIRI via RedHat Enterprise Linux 10 - WSL - X410 - Windows 11 - Linux - 2026
 
 How to install NIRI via Red Hat Enterprise Linux 10 - TEXT VIA GITHUB
-Coming SONE..
+https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt
 
 How to install NIRI via Red Hat Enterprise Linux 10 - MOVIE VIA YOUTUBE
 Coming SONE..
