@@ -40,9 +40,6 @@ MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://githu
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - REDHAT 10 AND NIRI
 
-Use X410 - X Server for Windows 11 and it works well.
-https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
-
 Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
 https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
 
