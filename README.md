@@ -18,7 +18,7 @@ Sister WSL desktop projects for WSL
 | Overview site | https://github.com/vinberg88/vinberg88.github.io |
 
 
-### RHEL 10.2 · Windows 11 · MATE · GNOME · KDE Plasma 6
+### RHEL 10 · Windows 11 · MATE · GNOME · KDE Plasma 6
 
 [![RHEL](https://img.shields.io/badge/Red%20Hat-Enterprise%20Linux%2010.2-EE0000?style=for-the-badge&logo=redhat&logoColor=white)](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
 [![WSL2](https://img.shields.io/badge/WSL-2-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/vinberg88)
@@ -36,6 +36,54 @@ A community project for running a real Red Hat Enterprise Linux userspace under 
 [Wallpapers](wallpapers/)
 
 </div>
+
+---
+## 🟢 NIRI DMS - REDHAT 10 - FOR WSL and WINDOWS 11
+
+About NIRI DMS - https://duxlabs.dev
+
+Niri is not your typical tiling window manager. It describes itself as a "scrollable tiling Wayland compositor," and that
+one word, scrollable changes everything. Traditional tiling WMs like i3 or Sway divide your screen into a fixed grid. Every
+time you open a new window, all the existing ones get reshuffled and resized. If you have ever lost track of your editor because
+Firefox decided to squish it into a 200-pixel-wide column, you know exactly how jarring that can be. Niri works differently.
+Windows are arranged in columns on an infinite horizontal strip that extends to the right. Opening a new window never causes
+existing windows to resize. You simply scroll sideways to bring other windows into view, much like flipping through pages on a tablet.
+
+How to install NIRI DMS via REDHAT 10.3 - TEXT VIA GITHUB 🔟
+
+    https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt
+
+How to install NIRI DMS via REDHAT 10.3 - MOVIE VIA YOTUBE 🔟
+
+    Comming SONE...
+
+<p align="center">
+<a href="https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt">
+<img width="1920" height="1080" alt="Redhat10-NIRI" src="https://github.com/user-attachments/assets/250f6871-4f9f-4648-8def-f69151bbaff5" />
+</p>
+
+About Red Hat Enterprise Linux 10.3 - https://www.Redhat.com/en
+
+Red Hat is the leading provider of enterprise open source software—including Linux®, hybrid cloud, AI, and automation
+technologies. We work alongside a community of contributors, customers, and partners to build technology that unlocks
+opportunities for innovation, everywhere. With engineers connected to open source communities, the freedom of our
+subscription model, and a broad portfolio of Products that's constantly expanding, Red Hat is here to help
+you face your business challenges head-on. We're successful because we stay true to the original intent
+of open source. Red Hat taps into the collective talent and innovation of open source communities to produce
+better software. Red Hatters are empowered to contribute their ideas and skills, no matter their
+job title. Passionate, diverse groups of people are free to debate, collaborate, and take action.
+Together, we create an environment where the best ideas thrive. Red Hat delivers hardened, open source
+solutions that make it easier for enterprises to work across platforms and environments, from the core datacenter
+to the network edge. By operating transparently and responsibly, we continue to be a catalyst in open 
+source communities, helping you build flexible, powerful IT infrastructure solutions.
+
+Download RedHat 10 HERE VIA REDHATS HOMEPAGE.
+
+    https://developers.redhat.com/products/rhel/download#downloadsbyrelease
+
+❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
+
+Regards Mattias Vinberg - Stockholm - Sweden - 2026
 
 ---
 
