@@ -1,0 +1,579 @@
+Redhat 10 and NIRI - Install NIRI via RedHat Enterprise Linux 10 - WSL - X410 - Windows 11 - Linux - 2026
+
+How to install NIRI via Red Hat Enterprise Linux 10 - TEXT VIA GITHUB
+Coming SONE..
+
+How to install NIRI via Red Hat Enterprise Linux 10 - MOVIE VIA YOUTUBE
+Coming SONE..
+
+❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
+
+DOWNLOAD REDHAT 10.3 HERE: https://developers.redhat.com/products/rhel/download
+
+Go here for more info - RedHat WSL - GITHUB Guide - https://github.com/vinberg88/redhat
+
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+
+TOOLS THAT I USE FOR WSL and WINDOWS 11 - REDHAT 10 AND NIRI
+
+Use X410 - X Server for Windows 11 and it works well.
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+About Red Hat Enterprise Linux 10.3 - https://www.Redhat.com/en
+
+Red Hat is the leading provider of enterprise open source
+software—including Linux®, hybrid cloud, AI, and automation
+technologies. We work alongside a community of contributors,
+customers, and partners to build technology that unlocks
+opportunities for innovation, everywhere. With engineers
+connected to open source communities, the freedom of our
+subscription model, and a broad portfolio of Products
+that's constantly expanding, Red Hat is here to help
+you face your business challenges head-on. We're 
+successful because we stay true to the original intent
+of open source. Red Hat taps into the collective talent
+and innovation of open source communities to produce
+better software. Red Hatters are empowered to
+contribute their ideas and skills, no matter their
+job title. Passionate, diverse groups of people are
+free to debate, collaborate, and take action.
+Together, we create an environment where the best
+ideas thrive. Red Hat delivers hardened, open source
+solutions that make it easier for enterprises to work
+across platforms and environments, from the core datacenter
+to the network edge. By operating transparently and 
+responsibly, we continue to be a catalyst in open 
+source communities, helping you build flexible, powerful
+IT infrastructure solutions.
+
+About NIRI DMS - https://duxlabs.dev - 2026
+
+Niri is not your typical tiling window manager. It describes
+itself as a "scrollable tiling Wayland compositor," and that
+one word, scrollable changes everything. Traditional tiling WMs
+like i3 or Sway divide your screen into a fixed grid. Every
+time you open a new window, all the existing ones get reshuffled
+and resized. If you have ever lost track of your editor because
+Firefox decided to squish it into a 200-pixel-wide column, you
+know exactly how jarring that can be. Niri works differently.
+Windows are arranged in columns on an infinite horizontal strip 
+that extends to the right. Opening a new window never causes
+existing windows to resize. You simply scroll sideways to bring 
+other windows into view, much like flipping through pages on a tablet.
+
+ABOUT WSL for WINDOWS via GITHUB - MY PAGE - https://vinberg88.github.io
+
+New page for project - WSL - https://github.com/vinberg88
+
+WSL stands for Windows Subsystem for Linux, a feature of Windows that
+allows users to run a Linux environment directly on their Windows
+machine without needing a separate virtual machine or dual-booting.
+
+More info - RedHat WSL - GITHUB Guide - NIRI - https://github.com/vinberg88/redhat
+
+------------------------------------------------------
+
+TIME TO START INSTALL OF NIRI AND Red Hat Enterprise Linux 10.3 VIA WINDOWS 11 - WSL
+
+------------------------------------------------------
+
+Download REDHAT 10.3 for wsl HERE and start to build NIRI DMS ✅ - 2026
+
+Download Red Hat Enterprise Linux 10.3 here: https://developers.redhat.com/products/rhel/download
+
+After download press the BLUE ICON and you are running REDHAT 10.3
+
+You will have something like this: rhel-10.3-x86_64-wsl2.wsl and a BLUE Icon.
+
+------------------------------------------------------
+
+After Red Hat Enterprise Linux 10.3 is installed Login as ROOT USER ✅
+
+------------------------------------------------------
+
+Type in terminal CD so you are note in root dir: cd
+
+------------------------------------------------------
+
+CHANGE THE DEFAULT USERNAME FOR REDHAT 10.3. The official RHEL 10.3 WSL image uses: cloud-user ✅
+
+
+Change cloud-user to your own username. Example: My username is adolf.
+
+
+Copy and paste in terminal - root user: usermod -l adolf cloud-user
+
+Copy and paste in terminal - root user: groupmod -n adolf cloud-user
+
+Copy and paste in terminal - root user: usermod -d /home/adolf -m adolf
+
+------------------------------------------------------
+
+Make sure the user is a member of Wheel remember to change adolf to your username ✅
+
+Copy and paste in terminal - root user: usermod -aG wheel adolf
+
+------------------------------------------------------
+
+Set passwords for your USER and ROOT ✅
+
+Copy and paste in terminal - root user: passwd adolf
+
+Copy and paste in terminal - root user: passwd root
+
+------------------------------------------------------
+
+Now registerat REDHAT 10 via terminal for Redhat 10. Login in via terminal and use same login as redhat page - User is email adress. Password same as redhat page ✅
+
+Copy and paste in terminal - root user: subscription-manager register
+
+Follow instructions in terminal for REDHAT 10.3
+
+LOGIN FOR ME AND REDHAT 10 FROM PAGE - LOGIN Email - vinberg@bahnhof.se
+
+LOGIN FOR ME AND REDHAT 10 FROM PAGE - Same Pass as page: KUKEN987654321!
+
+------------------------------------------------------
+
+Copy and paste in terminal - root user: subscription-manager status
+
+You will see this if all works on REDHAT 10.3
+
++-------------------------------------------+
+   System Status Details
++-------------------------------------------+
+
+Overall Status: Registered
+
+------------------------------------------------------
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+------------------------------------------------------
+
+Install nano, sudo, wget and dnf-plugins-core as root user ✅
+
+dnf check-update
+dnf install dnf-utils -y
+dnf install dnf-plugins-core -y
+dnf install sudo -y
+dnf install wget -y
+dnf install nano -y
+
+sudo nano /etc/dnf/dnf.conf
+
+Add the following line: max_parallel_downloads=10 and fastestmirror=True in bottom in nano.
+
+max_parallel_downloads=10
+fastestmirror=True
+
+------------------------------------------------------
+
+Next open nano and add username. adolf is my name you use your username for REDHAT 10 and NIRI ✅
+
+Copy and paste in terminal - root user: sudo nano /etc/wsl.conf
+
+Like this in terminal for Redhat 10 - Dont forget to change username from adolf to your user =]
+
+[boot]
+systemd = true
+
+[user]
+default=adolf
+
+------------------------------------------------------
+
+Next add your username to visudo file ✅
+
+Copy and paste in terminal - root user: sudo EDITOR=nano visudo
+
+Like this - Change adolf to your username. Add user to top of file - save and quit.
+
+adolf ALL=(ALL) ALL
+
+------------------------------------------------------
+
+Restart Redhat 10.3 and login as normal user - Restart Redhat 10.3 and login as normal user ✅
+
+After restart you will see you username in terminal: [adolf@vinberg88 ~]$
+
+------------------------------------------------------
+
+Add this Repos to terminal for Redhat 10.3 - AS Normal USER =]
+
+sudo subscription-manager repos --enable codeready-builder-for-rhel-10-$(arch)-rpms
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo /usr/bin/crb enable
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terrael$releasever' terra-release
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+------------------------------------------------------
+
+Paste in terminal - Update Redhat 10.3 and make Redhat ready for NIRI.
+
+sudo dnf upgrade --refresh --allowerasing --nobest --skip-broken -y
+
+---------------------------------------
+
+Install DMS its nice for NIRI - Centos 10.3 - 2026
+
+
+sudo dnf install git wget curl nano sudo bash -y
+
+curl -fsSL https://install.danklinux.com | sh
+
+
+NOTE - SELECT Alacritty from terminal for NIRI.
+
+
+---------------------------------------
+
+Install fastfetch for CENTOS 10 STREAM and NIRI - Extra install mpv player so we have MEDIA =)
+
+sudo dnf install fastfetch mpv -y
+
+Put this in terminal to Test: fastfetch
+
+------------------------------------------------------
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+------------------------------------------------------
+
+Install Google Chrome - work werry god via Centos 10 and NIRI
+
+sudo dnf install yum wget git curl
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+---------------------------------------
+
+Download some Wallpapers for NIRI DMS - 1 gig - 1500 Wallpapers
+
+git clone https://github.com/Axenide/wallpapers.git
+
+------------------------------------------------------
+
+Install Visual studio code from Microsoft - Centos 10 - 2026
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+---------------------------------------
+
+Install fastfetch - like Neofetch but faster for Redhat 10.3 and NIRI DMS
+
+sudo dnf install fastfetch
+
+Put this in terminal to Test: fastfetch
+
+------------------------------------------------------
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+------------------------------------------------------
+
+Install google-chrome - paste all under this paragraph in terminal - Redhat 10.3 AND NIRI.
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+------------------------------------------------------
+
+Install CODE Visual studio code - 2026 - Microsoft - Redhat 10.3 - NIRI DMS - 2026
+
+sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+
+printf '[code]
+name=Visual Studio Code
+baseurl=https://packages.microsoft.com/yumrepos/vscode
+enabled=1
+autorefresh=1
+type=rpm-md
+gpgcheck=1
+gpgkey=https://packages.microsoft.com/keys/microsoft.asc
+' | sudo tee /etc/yum.repos.d/vscode.repo
+
+sudo dnf install code
+
+---------------------------------------
+
+Now lets install Spotify From Sweden - Centos 10 and NIRI - WSL - 2026
+
+sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
+
+sudo dnf -y install spotify-client
+
+---------------------------------------
+
+Install Gimp for Centos 10 so we can PIANT - NIRI
+
+sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
+
+sudo dnf install gimp -y
+
+---------------------------------------
+
+Install terminals for CENTOS 10 and NIRI DMS
+
+sudo dnf install terminator kitty tilix alacritty konsole*
+
+---------------------------------------
+
+Install Flatpak for Redhat 10.3 and NIRI DMS
+
+Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
+
+Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Copy and paste: sudo flatpak install flathub com.rafaelmardojai.Blanket
+
+------------------------------------------------------
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+------------------------------------------------------
+
+Install LibreOffice via rpm package for REDHAT 10 - DESKTOP NIRI DMS - 2026
+
+sudo flatpak install flathub org.libreoffice.LibreOffice
+
+------------------------------------------------------
+
+INSTALL THEMES FOR NIRI DMS via WSL and Redhat 10.3 - No need to install.
+
+sudo dnf install papirus-icon-theme -y
+sudo dnf install oxygen-cursor-themes -y
+sudo dnf install breeze-cursor-theme -y
+sudo dnf install oxygen-cursor-themes -y
+sudo dnf install fluent-kde-theme -y
+sudo dnf install fluent-icon-theme -y
+sudo dnf install gtk4-theme-orchis -y
+sudo dnf install gtk3-theme-orchis -y 
+sudo dnf install human-theme-gtk -y
+sudo dnf install cinnamon-theme-orchis -y
+sudo dnf install tango-icon-theme -y
+sudo dnf install awf-gtk4 -y
+sudo dnf install awf-gtk3 -y
+sudo dnf install adwaita++-Icons -y
+sudo dnf install tau-helium -y
+sudo dnf install gnome-shell-extension-user-theme -y
+sudo dnf install gnome-icon-theme-legacy gnome-icon-theme -y
+sudo dnf install aurorae -y
+sudo dnf install awf-gtk2 -y
+sudo dnf install awf-gtk4 -y
+sudo dnf install breeze-gtk -y
+sudo dnf install breeze-gtk-common -y
+sudo dnf install breeze-gtk-gtk2 -y
+sudo dnf install breeze-gtk-gtk3 -y
+sudo dnf install breeze-gtk-gtk4 -y
+
+------------------------------------------------------
+
+Tokyonight theme for GNOME and Redhat 10.3
+
+sudo dnf install gtk* sassc gnome-shell -y --nobest --skip-broken
+
+git clone https://github.com/Fausto-Korpsvart/Tokyonight-GTK-Theme.git Tokyonight
+cd Tokyonight
+cd themes
+./install.sh
+cd
+
+------------------------------------------------------
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+
+------------------------------------------------------
+
+Restart REDHAT 10 - RESTART redhat 10 - RESTART redhat 🔟
+
+------------------------------------------------------
+
+Time to start NIRI DMS and Redhat 10.3 FOR WSL =]
+
+
+Copy and paste in terminal: niri-session
+
+
+NOTE: Ypu mee need to restat 4 - 5 times before it start in full screen.
+
+NOTE: IT TAKE SOME TIME TO START FIRST ROUND ONE FOR NIRI DMS - REDHAT - JUST WAIT REDHAT WORKS WELL UNDER WSL AND NIRI DMS =)
+
+------------------------------------------------------
+
+Regards Mattias Vinberg - Red Hat Enterprise Linux 10.3 - NIRI - Linux - Microsoft - Windows 11 - Sweden - 2026
+
+                                            OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+
+                                            RedHat WSL - GITHUB - https://github.com/vinberg88/redhat 🔟
+
+           .MMM..:MMMMMMM                   Host: Windows Subsystem for Linux - RedHatEnterpriseLinux-10.3 (3.0.5.0)
+          MMMMMMMMMMMMMMMMMM                
+          MMMMMMMMMMMMMMMMMMMM.             Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+         MMMMMMMMMMMMMMMMMMMMMM             
+        ,MMMMMMMMMMMMMMMMMMMMMM:            MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026 - REDHAT INC
+        MMMMMMMMMMMMMMMMMMMMMMMM            
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            OS: Windows 11 Pro for Workstations (26H2) x86_64 
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          FIND ME ON GITHUB - WSL - https://github.com/vinberg88
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        
+MMMMMMMMMMM.                     MMMM       More desktops for WSL: https://github.com/vinberg88/opensuse
+`MMMMMMMMMMMMM.                 ,MMMMM.     
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    Mail: vinberg@duck.com
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    OS: Red Hat Enterprise Linux 10.3 (Coughlan) x86_64
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      Wsl info page - https://vinberg88.github.io
+                ``MMMMMMMMMMMMMMMMM'                                                                                      
+                                            Download RedHat 10 https://developers.redhat.com/products/rhel/download ✅
+                                      
+Red Hat Enterprise Linux, RHEL and CentOS are trademarks
+or registered trademarks of Red Hat, Inc. or its subsidiaries in the US
+and other countries. We are not affiliated with, endorsed by or
+sponsored by Red Hat Inc - NIRI DMS
+                                        
+------------------------------------------------------
