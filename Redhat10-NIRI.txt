@@ -4,7 +4,7 @@ How to install NIRI via Red Hat Enterprise Linux 10 - TEXT VIA GITHUB
 https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt
 
 How to install NIRI via Red Hat Enterprise Linux 10 - MOVIE VIA YOUTUBE
-Coming SONE..
+https://www.youtube.com/watch?v=CywbuIhXQ4M
 
 ❤ Thank you for being a part of the Red Hat Enterprise 10.3 and NIRI DMS Project for WSL2 ❤
 
