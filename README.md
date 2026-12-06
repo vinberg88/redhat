@@ -55,7 +55,7 @@ How to install NIRI DMS via REDHAT 10.3 - TEXT VIA GITHUB 🔟
 
 How to install NIRI DMS via REDHAT 10.3 - MOVIE VIA YOTUBE 🔟
 
-    Comming SONE...
+    https://www.youtube.com/watch?v=CywbuIhXQ4M
 
 <p align="center">
 <a href="https://github.com/vinberg88/redhat/blob/main/Redhat10-NIRI.txt">
